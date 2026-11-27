@@ -1,1 +1,1 @@
-I am just a c and c++ programmer
+I am just a c programmer
