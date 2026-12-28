@@ -1,1 +1,1 @@
-I am a c programmer that knows a bit of cpp
+I am learning c and use c as my main language and know a bit of cpp
