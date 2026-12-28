@@ -1,1 +1,1 @@
-I am just a c programmer that knows a bit of cpp
+I am a c programmer that knows a bit of cpp
